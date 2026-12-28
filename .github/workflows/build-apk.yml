@@ -16,7 +16,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
 
       - name: Instalar Java 17
         uses: actions/setup-java@v4
@@ -25,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Instalar dependencias
-        run: npm ci --ignore-scripts
+        run: npm install --ignore-scripts
 
       - name: Generar proyecto Android nativo
         run: npx expo prebuild --platform android --no-install
