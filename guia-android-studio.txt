@@ -1,0 +1,23 @@
+Guía: generar el APK sin depender de que todo salga a la primera en EAS
+========================================================================
+
+Vía recomendada (EAS, desde tu PC o desde un entorno con Node):
+  1. npm install
+  2. npx eas login
+  3. npx eas init
+  4. npx eas build -p android --profile preview
+  5. Descargás el .apk desde el enlace que da EAS y lo instalás en el teléfono.
+
+Vía alternativa (Android Studio, si EAS falla):
+  1. npx expo prebuild --platform android   (genera la carpeta android/)
+  2. Abrí la carpeta android/ en Android Studio.
+  3. Build > Build App Bundle(s) / APK(s) > Build APK(s).
+  4. El APK queda en android/app/build/outputs/apk/debug/ (debug) o
+     firmás un release desde Build > Generate Signed Bundle/APK.
+  Los módulos de este proyecto: modules/media-store (MediaStore) ya viene
+  incluido; react-native-audio-api entra como dependencia normal de npm.
+
+Nota: en esta primera entrega NO se verificó la compilación Android completa
+(el entorno de generación no tenía espacio para node_modules ni cuenta de
+Expo). Lo verificado es la lógica de mezcla en JS y la estructura del
+proyecto. El primer eas build es la prueba real de compilación.

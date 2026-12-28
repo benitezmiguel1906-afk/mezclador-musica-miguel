@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Mezclador de Miguel",
+    "slug": "mezclador-de-miguel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "mezclador-miguel",
+    "android": {
+      "package": "com.miguel.mezcladormusica",
+      "permissions": [
+        "READ_MEDIA_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "POST_NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#1d4ed8"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.miguel.mezcladormusica"
+    },
+    "plugins": [
+      "expo-audio",
+      [
+        "expo-file-system",
+        {
+          "enablePermissions": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
