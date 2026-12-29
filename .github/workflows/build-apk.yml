@@ -29,15 +29,15 @@ jobs:
       - name: Generar proyecto Android nativo
         run: npx expo prebuild --platform android --no-install
 
-      - name: Compilar APK debug
+      - name: Compilar APK release
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleRelease
 
       - name: Subir el APK
         uses: actions/upload-artifact@v4
         with:
-          name: mezclador-debug-apk
-          path: android/app/build/outputs/apk/debug/*.apk
+          name: mezclador-release-apk
+          path: android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
