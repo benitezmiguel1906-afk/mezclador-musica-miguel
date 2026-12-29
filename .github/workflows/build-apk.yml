@@ -29,9 +29,6 @@ jobs:
       - name: Generar proyecto Android nativo
         run: npx expo prebuild --platform android --no-install
 
-      - name: Ajustar Gradle
-        run: sed -i s/gradle-9.4.1-bin/gradle-9.3.1-bin/ android/gradle/wrapper/gradle-wrapper.properties
-
       - name: Compilar APK debug
         working-directory: android
         run: |

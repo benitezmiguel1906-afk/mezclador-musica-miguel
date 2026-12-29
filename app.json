@@ -23,6 +23,14 @@
       "bundleIdentifier": "com.miguel.mezcladormusica"
     },
     "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 37
+          }
+        }
+      ],
       "expo-audio",
       [
         "expo-file-system",
